@@ -2,7 +2,7 @@ _This project has been created as part of the 42 curriculum by juliatav_
 
 ## Description
 
-Inspired by the classic Dining Philosophers problem, **Codexion** simulates coders competing for shared resources, implemented in C using the POSIX threads (pthreads) API.. Here `number_of_coders` coders sit in a circle with one USB dongle between each pair of neighbours. Each coder cycles through compiling, debugging and refactoring. 
+Inspired by the classic Dining Philosophers problem, **Codexion** simulates coders competing for shared resources, implemented in C using the POSIX threads (pthreads) API. Here `number_of_coders` coders sit in a circle with one USB dongle between each pair of neighbours. Each coder cycles through compiling, debugging, and refactoring. 
 
 Compiling requires holding both neighbouring dongles at once. A coder who doesn't compile  for `time_to_burnout` ms burns out, after compiling, dongles must cooldown for `time_to_cooldown` ms. The simulation ends when every coder has compiled `number_of_compiles_required` times or when a coder burns out.
 
